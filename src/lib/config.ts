@@ -18,6 +18,8 @@ export const ACTIVITIES: Activity[] = [
     duration: 5,
     statModifiers: { intelligence: 10, energy: -5, happiness: 5 },
     icon: BookOpenText,
+    image: 'https://picsum.photos/seed/yerin-reading/400/600',
+    hint: 'girl reading',
   },
   {
     id: 'play_outside',
@@ -26,6 +28,8 @@ export const ACTIVITIES: Activity[] = [
     duration: 4,
     statModifiers: { happiness: 15, energy: -10 },
     icon: Wind,
+    image: 'https://picsum.photos/seed/yerin-playing/400/600',
+    hint: 'girl playing',
   },
   {
     id: 'take_nap',
@@ -34,6 +38,8 @@ export const ACTIVITIES: Activity[] = [
     duration: 6,
     statModifiers: { energy: 30, happiness: -5 },
     icon: BedDouble,
+    image: 'https://picsum.photos/seed/yerin-napping/400/600',
+    hint: 'girl napping',
   },
 ];
 

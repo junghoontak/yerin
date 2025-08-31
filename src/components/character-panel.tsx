@@ -9,8 +9,12 @@ import { OUTFITS, ACCESSORIES } from '@/lib/config';
 import type { Outfit, Accessory } from '@/lib/types';
 
 export default function CharacterPanel() {
-  const { outfit, accessory, setOutfit, setAccessory, isWorking } = useGame();
+  const { outfit, accessory, setOutfit, setAccessory, isWorking, currentActivity } = useGame();
   const currentOutfit = OUTFITS.find((o) => o.id === outfit) || OUTFITS[0];
+
+  const characterImage = isWorking && currentActivity ? currentActivity.image : currentOutfit.image;
+  const characterAlt = isWorking && currentActivity ? currentActivity.name : currentOutfit.name;
+  const characterHint = isWorking && currentActivity ? currentActivity.hint : currentOutfit.hint;
 
   return (
     <Card>
@@ -20,15 +24,15 @@ export default function CharacterPanel() {
       <CardContent className="space-y-6">
         <div className="relative aspect-[2/3] w-full rounded-lg overflow-hidden bg-secondary">
           <Image
-            key={currentOutfit.id}
-            src={currentOutfit.image}
-            alt={currentOutfit.name}
+            key={characterImage}
+            src={characterImage}
+            alt={characterAlt}
             fill
             priority
             className="object-cover"
-            data-ai-hint={currentOutfit.hint}
+            data-ai-hint={characterHint}
           />
-          {accessory !== 'none' && (
+          {accessory !== 'none' && !isWorking && (
             <div className="absolute top-4 right-4 bg-primary/80 text-primary-foreground text-xs px-2 py-1 rounded-full backdrop-blur-sm">
               {ACCESSORIES.find((a) => a.id === accessory)?.name}
             </div>

@@ -14,6 +14,8 @@ export interface Activity {
   duration: number; // in seconds
   statModifiers: Partial<Stats>;
   icon: LucideIcon;
+  image: string;
+  hint: string;
 }
 
 export type Outfit = 'default' | 'pajamas' | 'dress';
