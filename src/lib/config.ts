@@ -1,5 +1,5 @@
 import type { Activity, Stats, Outfit, Accessory } from './types';
-import { BookOpenText, Wind, BedDouble, Utensils, School, ToyBrick } from 'lucide-react';
+import { BookOpenText, Wind, BedDouble, Utensils, School, ToyBrick, PartyPopper } from 'lucide-react';
 
 export const GAME_NAME = '예린이 키우기';
 export const SUBTITLE = 'A raising sim by Gemini';
@@ -70,6 +70,16 @@ export const ACTIVITIES: Activity[] = [
     icon: ToyBrick,
     image: 'https://picsum.photos/seed/storybook-dolls/400/600',
     hint: 'storybook illustration dolls',
+  },
+  {
+    id: 'party',
+    name: '파티하기',
+    description: '행복을 크게 높이고 에너지도 얻습니다.',
+    duration: 7,
+    statModifiers: { happiness: 20, energy: 5 },
+    icon: PartyPopper,
+    image: 'https://picsum.photos/seed/storybook-partying/400/600',
+    hint: 'storybook illustration party',
   },
 ];
 
