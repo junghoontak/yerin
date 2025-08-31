@@ -1,5 +1,5 @@
 import type { Activity, Stats, Outfit, Accessory } from './types';
-import { BookOpenText, Wind, BedDouble } from 'lucide-react';
+import { BookOpenText, Wind, BedDouble, Utensils } from 'lucide-react';
 
 export const GAME_NAME = '예린이 키우기';
 export const SUBTITLE = 'A raising sim by Gemini';
@@ -40,6 +40,16 @@ export const ACTIVITIES: Activity[] = [
     icon: BedDouble,
     image: 'https://picsum.photos/seed/manga-napping/400/600',
     hint: 'anime girl napping',
+  },
+  {
+    id: 'eat_meal',
+    name: '밥 먹기',
+    description: '행복과 에너지를 증가시킵니다.',
+    duration: 3,
+    statModifiers: { happiness: 10, energy: 15 },
+    icon: Utensils,
+    image: 'https://picsum.photos/seed/manga-eating/400/600',
+    hint: 'anime girl eating',
   },
 ];
 
