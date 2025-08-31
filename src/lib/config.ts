@@ -18,8 +18,8 @@ export const ACTIVITIES: Activity[] = [
     duration: 5,
     statModifiers: { intelligence: 10, energy: -5, happiness: 5 },
     icon: BookOpenText,
-    image: 'https://picsum.photos/seed/yerin-reading/400/600',
-    hint: 'girl reading',
+    image: 'https://picsum.photos/seed/manga-reading/400/600',
+    hint: 'anime girl reading',
   },
   {
     id: 'play_outside',
@@ -28,8 +28,8 @@ export const ACTIVITIES: Activity[] = [
     duration: 4,
     statModifiers: { happiness: 15, energy: -10 },
     icon: Wind,
-    image: 'https://picsum.photos/seed/yerin-playing/400/600',
-    hint: 'girl playing',
+    image: 'https://picsum.photos/seed/manga-playing/400/600',
+    hint: 'anime girl playing',
   },
   {
     id: 'take_nap',
@@ -38,15 +38,15 @@ export const ACTIVITIES: Activity[] = [
     duration: 6,
     statModifiers: { energy: 30, happiness: -5 },
     icon: BedDouble,
-    image: 'https://picsum.photos/seed/yerin-napping/400/600',
-    hint: 'girl napping',
+    image: 'https://picsum.photos/seed/manga-napping/400/600',
+    hint: 'anime girl napping',
   },
 ];
 
 export const OUTFITS: { id: Outfit; name: string; image: string; hint: string }[] = [
-  { id: 'default', name: '평상복', image: 'https://picsum.photos/seed/yerin-default/400/600', hint: 'girl smiling' },
-  { id: 'pajamas', name: '파자마', image: 'https://picsum.photos/seed/yerin-pajamas/400/600', hint: 'girl sleeping' },
-  { id: 'dress', name: '예쁜 드레스', image: 'https://picsum.photos/seed/yerin-dress/400/600', hint: 'girl elegant' },
+  { id: 'default', name: '평상복', image: 'https://picsum.photos/seed/manga-default/400/600', hint: 'anime girl smiling' },
+  { id: 'pajamas', name: '파자마', image: 'https://picsum.photos/seed/manga-pajamas/400/600', hint: 'anime girl sleeping' },
+  { id: 'dress', name: '예쁜 드레스', image: 'https://picsum.photos/seed/manga-dress/400/600', hint: 'anime girl elegant' },
 ];
 
 export const ACCESSORIES: { id: Accessory; name: string }[] = [

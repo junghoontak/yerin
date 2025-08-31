@@ -15,11 +15,11 @@ function StartScreen({ onStartGame, onContinueGame }: { onStartGame: () => void;
   return (
     <div className="relative w-screen h-screen">
       <Image
-        src="https://picsum.photos/seed/yerin-start/1920/1080"
+        src="https://picsum.photos/seed/manga-world/1920/1080"
         alt="게임 시작 화면"
         fill
         className="object-cover"
-        data-ai-hint="fantasy candy world"
+        data-ai-hint="anime style cute"
       />
       <div className="absolute inset-0 bg-black/20 flex flex-col items-center justify-center">
         <div className="text-center">
