@@ -1,5 +1,5 @@
 import type { Activity, Stats, Outfit, Accessory } from './types';
-import { BookOpenText, Wind, BedDouble, Utensils, School } from 'lucide-react';
+import { BookOpenText, Wind, BedDouble, Utensils, School, ToyBrick } from 'lucide-react';
 
 export const GAME_NAME = '예린이 키우기';
 export const SUBTITLE = 'A raising sim by Gemini';
@@ -60,6 +60,16 @@ export const ACTIVITIES: Activity[] = [
     icon: School,
     image: 'https://picsum.photos/seed/manga-daycare/400/600',
     hint: 'anime girl daycare',
+  },
+  {
+    id: 'play_with_dolls',
+    name: '인형놀이 하기',
+    description: '행복과 지능을 약간 높여줍니다.',
+    duration: 5,
+    statModifiers: { happiness: 15, intelligence: 5, energy: -5 },
+    icon: ToyBrick,
+    image: 'https://picsum.photos/seed/manga-dolls/400/600',
+    hint: 'anime girl dolls',
   },
 ];
 
