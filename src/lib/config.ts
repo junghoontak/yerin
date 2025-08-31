@@ -18,8 +18,8 @@ export const ACTIVITIES: Activity[] = [
     duration: 5,
     statModifiers: { intelligence: 10, energy: -5, happiness: 5 },
     icon: BookOpenText,
-    image: 'https://picsum.photos/seed/manga-reading/400/600',
-    hint: 'anime girl reading',
+    image: 'https://picsum.photos/seed/storybook-reading/400/600',
+    hint: 'storybook illustration reading',
   },
   {
     id: 'play_outside',
@@ -28,8 +28,8 @@ export const ACTIVITIES: Activity[] = [
     duration: 4,
     statModifiers: { happiness: 15, energy: -10 },
     icon: Wind,
-    image: 'https://picsum.photos/seed/manga-playing/400/600',
-    hint: 'anime girl playing',
+    image: 'https://picsum.photos/seed/storybook-playing/400/600',
+    hint: 'storybook illustration playing',
   },
   {
     id: 'take_nap',
@@ -38,8 +38,8 @@ export const ACTIVITIES: Activity[] = [
     duration: 6,
     statModifiers: { energy: 30, happiness: -5 },
     icon: BedDouble,
-    image: 'https://picsum.photos/seed/manga-napping/400/600',
-    hint: 'anime girl napping',
+    image: 'https://picsum.photos/seed/storybook-napping/400/600',
+    hint: 'storybook illustration napping',
   },
   {
     id: 'eat_meal',
@@ -48,8 +48,8 @@ export const ACTIVITIES: Activity[] = [
     duration: 3,
     statModifiers: { happiness: 10, energy: 15 },
     icon: Utensils,
-    image: 'https://picsum.photos/seed/manga-eating/400/600',
-    hint: 'anime girl eating',
+    image: 'https://picsum.photos/seed/storybook-eating/400/600',
+    hint: 'storybook illustration eating',
   },
   {
     id: 'go_to_daycare',
@@ -58,8 +58,8 @@ export const ACTIVITIES: Activity[] = [
     duration: 8,
     statModifiers: { intelligence: 15, happiness: 10, energy: -20 },
     icon: School,
-    image: 'https://picsum.photos/seed/manga-daycare/400/600',
-    hint: 'anime girl daycare',
+    image: 'https://picsum.photos/seed/storybook-daycare/400/600',
+    hint: 'storybook illustration daycare',
   },
   {
     id: 'play_with_dolls',
@@ -68,15 +68,15 @@ export const ACTIVITIES: Activity[] = [
     duration: 5,
     statModifiers: { happiness: 15, intelligence: 5, energy: -5 },
     icon: ToyBrick,
-    image: 'https://picsum.photos/seed/manga-dolls/400/600',
-    hint: 'anime girl dolls',
+    image: 'https://picsum.photos/seed/storybook-dolls/400/600',
+    hint: 'storybook illustration dolls',
   },
 ];
 
 export const OUTFITS: { id: Outfit; name: string; image: string; hint: string }[] = [
-  { id: 'default', name: '평상복', image: 'https://picsum.photos/seed/manga-default/400/600', hint: 'anime girl smiling' },
-  { id: 'pajamas', name: '파자마', image: 'https://picsum.photos/seed/manga-pajamas/400/600', hint: 'anime girl sleeping' },
-  { id: 'dress', name: '예쁜 드레스', image: 'https://picsum.photos/seed/manga-dress/400/600', hint: 'anime girl elegant' },
+  { id: 'default', name: '평상복', image: 'https://picsum.photos/seed/storybook-default/400/600', hint: 'storybook illustration smiling' },
+  { id: 'pajamas', name: '파자마', image: 'https://picsum.photos/seed/storybook-pajamas/400/600', hint: 'storybook illustration sleeping' },
+  { id: 'dress', name: '예쁜 드레스', image: 'https://picsum.photos/seed/storybook-dress/400/600', hint: 'storybook illustration elegant' },
 ];
 
 export const ACCESSORIES: { id: Accessory; name: string }[] = [
