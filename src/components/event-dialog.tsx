@@ -23,7 +23,7 @@ export default function EventDialog() {
         <DialogHeader>
           <DialogTitle className="flex items-center gap-2 font-headline">
             <Gift className="h-5 w-5 text-primary" />
-            A Random Event Occurred!
+            랜덤 이벤트 발생!
           </DialogTitle>
           <DialogDescription className="pt-2 text-left">
             {event?.eventDescription}
@@ -35,14 +35,14 @@ export default function EventDialog() {
             <div className="flex items-center gap-2 bg-secondary p-3 rounded-lg border border-primary/20">
               <Sparkles className="h-5 w-5 text-primary" />
               <div>
-                <p className="font-semibold">Rare Item Found!</p>
+                <p className="font-semibold">희귀 아이템 발견!</p>
                 <p className="text-sm text-foreground">{event.rareItemName}</p>
               </div>
             </div>
           )}
         </div>
         <DialogFooter>
-          <Button onClick={closeEventDialog}>Continue</Button>
+          <Button onClick={closeEventDialog}>계속하기</Button>
         </DialogFooter>
       </DialogContent>
     </Dialog>

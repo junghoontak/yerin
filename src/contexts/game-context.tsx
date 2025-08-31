@@ -84,8 +84,8 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     const energyCost = activity.statModifiers.energy ? Math.abs(activity.statModifiers.energy) : 0;
     if (gameState.stats.energy < energyCost) {
       toast({
-        title: "Not enough energy!",
-        description: "Yerin is too tired to do this activity. Try napping to restore energy.",
+        title: "에너지가 부족해요!",
+        description: "예린이가 너무 피곤해서 이 활동을 할 수 없어요. 낮잠으로 에너지를 회복시켜 보세요.",
         variant: 'destructive',
       });
       return;
@@ -128,8 +128,8 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
         setEvent(eventResult);
       } catch (error) {
          toast({
-          title: "An unexpected error occurred",
-          description: "Could not generate an event. Please try again.",
+          title: "예상치 못한 오류가 발생했습니다",
+          description: "이벤트를 생성할 수 없습니다. 다시 시도해 주세요.",
           variant: "destructive",
         });
       }

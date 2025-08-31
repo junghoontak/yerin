@@ -1,8 +1,8 @@
 import type { Activity, Stats, Outfit, Accessory } from './types';
 import { BookOpenText, Wind, BedDouble } from 'lucide-react';
 
-export const GAME_NAME = 'YerinSim';
-export const SUBTITLE = '예린이 키우기';
+export const GAME_NAME = '예린이 키우기';
+export const SUBTITLE = 'A raising sim by Gemini';
 
 export const INITIAL_STATS: Stats = {
   happiness: 50,
@@ -13,24 +13,24 @@ export const INITIAL_STATS: Stats = {
 export const ACTIVITIES: Activity[] = [
   {
     id: 'read_book',
-    name: 'Read a book',
-    description: 'Boosts intelligence, but consumes some energy.',
+    name: '책 읽기',
+    description: '지능을 높이지만 약간의 에너지를 소모합니다.',
     duration: 5,
     statModifiers: { intelligence: 10, energy: -5, happiness: 5 },
     icon: BookOpenText,
   },
   {
     id: 'play_outside',
-    name: 'Play outside',
-    description: 'Greatly boosts happiness and consumes energy.',
+    name: '밖에서 놀기',
+    description: '행복을 크게 높이고 에너지를 소모합니다.',
     duration: 4,
     statModifiers: { happiness: 15, energy: -10 },
     icon: Wind,
   },
   {
     id: 'take_nap',
-    name: 'Take a nap',
-    description: 'Restores energy, but might decrease happiness a little.',
+    name: '낮잠 자기',
+    description: '에너지를 회복하지만 행복이 약간 감소할 수 있습니다.',
     duration: 6,
     statModifiers: { energy: 30, happiness: -5 },
     icon: BedDouble,
@@ -38,15 +38,15 @@ export const ACTIVITIES: Activity[] = [
 ];
 
 export const OUTFITS: { id: Outfit; name: string; image: string; hint: string }[] = [
-  { id: 'default', name: 'Casual Wear', image: 'https://picsum.photos/seed/yerin-default/400/600', hint: 'girl smiling' },
-  { id: 'pajamas', name: 'Pajamas', image: 'https://picsum.photos/seed/yerin-pajamas/400/600', hint: 'girl sleeping' },
-  { id: 'dress', name: 'Pretty Dress', image: 'https://picsum.photos/seed/yerin-dress/400/600', hint: 'girl elegant' },
+  { id: 'default', name: '평상복', image: 'https://picsum.photos/seed/yerin-default/400/600', hint: 'girl smiling' },
+  { id: 'pajamas', name: '파자마', image: 'https://picsum.photos/seed/yerin-pajamas/400/600', hint: 'girl sleeping' },
+  { id: 'dress', name: '예쁜 드레스', image: 'https://picsum.photos/seed/yerin-dress/400/600', hint: 'girl elegant' },
 ];
 
 export const ACCESSORIES: { id: Accessory; name: string }[] = [
-  { id: 'none', name: 'None' },
-  { id: 'glasses', name: 'Glasses' },
-  { id: 'hat', name: 'Hat' },
+  { id: 'none', name: '없음' },
+  { id: 'glasses', name: '안경' },
+  { id: 'hat', name: '모자' },
 ];
 
 export const RARE_ITEM_DROP_CHANCE = 0.2;

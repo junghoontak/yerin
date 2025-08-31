@@ -11,13 +11,19 @@ const statIcons = {
   energy: <Battery className="h-5 w-5 text-green-400" />,
 };
 
+const statNames: { [key: string]: string } = {
+  happiness: '행복',
+  intelligence: '지능',
+  energy: '에너지',
+};
+
 export default function StatsPanel() {
   const { stats } = useGame();
 
   return (
     <Card>
       <CardHeader>
-        <CardTitle className="font-headline">Status</CardTitle>
+        <CardTitle className="font-headline">상태</CardTitle>
       </CardHeader>
       <CardContent className="space-y-4">
         {Object.entries(stats).map(([key, value]) => (
@@ -25,7 +31,7 @@ export default function StatsPanel() {
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
                 {statIcons[key as keyof typeof statIcons]}
-                <span className="text-sm font-medium capitalize">{key}</span>
+                <span className="text-sm font-medium capitalize">{statNames[key]}</span>
               </div>
               <span className="text-sm font-semibold text-muted-foreground">{value} / 100</span>
             </div>

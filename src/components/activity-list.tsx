@@ -13,14 +13,14 @@ export default function ActivityList() {
   return (
     <Card className="h-full">
       <CardHeader>
-        <CardTitle className="font-headline">Activities</CardTitle>
-        <CardDescription>Choose an activity for Yerin to do.</CardDescription>
+        <CardTitle className="font-headline">활동</CardTitle>
+        <CardDescription>예린이가 할 활동을 선택하세요.</CardDescription>
       </CardHeader>
       <CardContent className="space-y-4">
         {isWorking && currentActivity && (
           <div className="space-y-2 p-4 bg-secondary rounded-lg">
             <div className="flex justify-between items-center text-sm font-medium">
-              <span>{currentActivity.name} in progress...</span>
+              <span>{currentActivity.name} 진행 중...</span>
               <span>{Math.round(activityProgress)}%</span>
             </div>
             <Progress value={activityProgress} />
@@ -45,7 +45,7 @@ export default function ActivityList() {
                   {isWorking && currentActivity?.id === activity.id ? (
                     <LoaderCircle className="animate-spin" />
                   ) : (
-                    `Start (${activity.duration}s)`
+                    `시작 (${activity.duration}초)`
                   )}
                 </Button>
               </CardContent>

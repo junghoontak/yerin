@@ -12,9 +12,9 @@ export default function InventoryPanel() {
       <CardHeader>
         <div className="flex items-center gap-2">
           <Backpack className="h-6 w-6" />
-          <CardTitle className="font-headline">Inventory</CardTitle>
+          <CardTitle className="font-headline">인벤토리</CardTitle>
         </div>
-        <CardDescription>Rare items you have collected.</CardDescription>
+        <CardDescription>수집한 희귀 아이템 목록입니다.</CardDescription>
       </CardHeader>
       <CardContent>
         {inventory.length > 0 ? (
@@ -27,7 +27,7 @@ export default function InventoryPanel() {
             ))}
           </ul>
         ) : (
-          <p className="text-sm text-center text-muted-foreground py-4">Your inventory is empty.</p>
+          <p className="text-sm text-center text-muted-foreground py-4">인벤토리가 비어있습니다.</p>
         )}
       </CardContent>
     </Card>

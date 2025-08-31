@@ -10,8 +10,8 @@ export async function createEvent(input: GenerateRandomEventInput): Promise<Gene
     console.error('Error generating event:', error);
     // Return a default error event that is still valid
     return {
-      eventDescription: 'After the activity, Yerin took a moment to quietly reflect. The world seems a little calmer now.',
-      statImpact: 'A moment of peace, with no significant change in stats.',
+      eventDescription: '활동 후 예린이는 조용히 생각에 잠겼습니다. 세상이 조금 더 평온해진 것 같아요.',
+      statImpact: '평화로운 순간, 능력치에 큰 변화는 없습니다.',
       rareItemDropped: false,
     };
   }

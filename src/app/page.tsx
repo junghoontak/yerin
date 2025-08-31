@@ -17,7 +17,7 @@ function GameUI() {
       <div className="flex flex-col items-center justify-center min-h-screen bg-background p-4">
         <div className="flex items-center space-x-4 text-primary-foreground opacity-80">
            <LoaderCircle className="animate-spin h-12 w-12" />
-           <span className="text-2xl font-headline">Loading YerinSim...</span>
+           <span className="text-2xl font-headline">예린이 키우기 로딩중...</span>
         </div>
       </div>
     );

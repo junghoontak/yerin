@@ -15,7 +15,7 @@ export default function CharacterPanel() {
   return (
     <Card>
       <CardHeader>
-        <CardTitle className="font-headline">Yerin</CardTitle>
+        <CardTitle className="font-headline">예린</CardTitle>
       </CardHeader>
       <CardContent className="space-y-6">
         <div className="relative aspect-[2/3] w-full rounded-lg overflow-hidden bg-secondary">
@@ -36,7 +36,7 @@ export default function CharacterPanel() {
         </div>
         <div className="space-y-4">
           <div>
-            <Label htmlFor="outfit-select">Outfit</Label>
+            <Label htmlFor="outfit-select">의상</Label>
             <Select
               value={outfit}
               onValueChange={(value) => setOutfit(value as Outfit)}
@@ -44,7 +44,7 @@ export default function CharacterPanel() {
               name="outfit-select"
             >
               <SelectTrigger>
-                <SelectValue placeholder="Select an outfit" />
+                <SelectValue placeholder="의상을 선택하세요" />
               </SelectTrigger>
               <SelectContent>
                 {OUTFITS.map((o) => (
@@ -56,7 +56,7 @@ export default function CharacterPanel() {
             </Select>
           </div>
           <div>
-            <Label htmlFor="accessory-select">Accessory</Label>
+            <Label htmlFor="accessory-select">악세서리</Label>
             <Select
               value={accessory}
               onValueChange={(value) => setAccessory(value as Accessory)}
@@ -64,7 +64,7 @@ export default function CharacterPanel() {
               name="accessory-select"
             >
               <SelectTrigger>
-                <SelectValue placeholder="Select an accessory" />
+                <SelectValue placeholder="악세서리를 선택하세요" />
               </SelectTrigger>
               <SelectContent>
                 {ACCESSORIES.map((a) => (
